@@ -1,0 +1,22 @@
+version: 2
+
+updates:
+   # python dependencies managed through poetry
+   - package-ecosystem: "pip"
+     directory: "/"
+     schedule:
+        interval: "weekly"
+     open-pull-requests-limit: 10
+     labels:
+       - "dependencies"
+       - "python"
+   
+   # Github Actions dependencies
+   - package-ecosystem: "github-actions"
+     directory: "/"
+     schedule:
+       interval: "weekly"
+     open-pull-requests-limit: 10
+     labels:
+       - "dependencies"
+       - "github-actions"
